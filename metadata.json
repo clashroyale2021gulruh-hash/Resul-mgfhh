@@ -1,0 +1,6 @@
+{
+  "name": "Aether Shell — Android Lockscreen & Launcher Studio",
+  "description": "120 FPS Android custom lockscreen and launcher architecture prototype with GPU spring physics, depth-effect clock layers, Kotlin starter code, and Gemini semantic search.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

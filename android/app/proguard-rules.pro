@@ -1,0 +1,2 @@
+-keep class com.aether.shell.** { *; }
+-dontwarn com.google.mlkit.**
